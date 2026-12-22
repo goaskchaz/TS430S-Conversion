@@ -1,4 +1,4 @@
-# Project requirements — v0.2
+# Project requirements — v0.3
 Date: 2026-12-22 | Status: initial planning baseline
 
 ## Common requirements
@@ -21,6 +21,9 @@ Date: 2026-12-22 | Status: initial planning baseline
 - P1-03: Retain original PLL, RF, IF, audio, PA and filter circuitry; retain any necessary nondigital circuitry on the control board.
 - P1-04: Map connectors, voltages, timing, display multiplexing, switch matrix, encoder and PLL protocols before driving signals.
 - P1-05: Prototype with Arduino Mega 2560 as a candidate; final MCU and driver choices remain open.
+- P1-07: Prefer COTS functional replacement; use existing Mega and evaluate DFR0921 terminal shield; add modules only as needed.
+- P1-08: IDB routes digital control/status and protected regulated power; original microphone/speaker/headphone audio, RF/IF and high-current PA paths bypass IDB.
+- P1-09: Document every signal disposition and verify voltage, timing, termination, power capacity and RF noise; independent hardware TX inhibit remains mandatory.
 - P1-06: Test standalone HMI, then receive-only operation, then protected TX.
 - Exit gate: original control behavior and appearance verified; receiver and transmitter meet agreed baseline/service limits; safe fault behavior demonstrated.
 
