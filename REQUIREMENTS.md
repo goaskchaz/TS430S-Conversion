@@ -1,4 +1,4 @@
-# Project requirements — v0.1
+# Project requirements — v0.2
 Date: 2026-12-22 | Status: initial planning baseline
 
 ## Common requirements
@@ -24,12 +24,14 @@ Date: 2026-12-22 | Status: initial planning baseline
 - P1-06: Test standalone HMI, then receive-only operation, then protected TX.
 - Exit gate: original control behavior and appearance verified; receiver and transmitter meet agreed baseline/service limits; safe fault behavior demonstrated.
 
-## Phase 2 — Radio 2: Radio electronics modernization
-- P2-01: Reuse validated phase 1 control architecture and original front panel.
-- P2-02: Evaluate and selectively upgrade PLL/local oscillator, RF front end, IF/filtering, audio, power supply, switching and PA/protection as justified by measurements.
-- P2-03: Preserve original modes and operating behavior; define performance targets before selecting replacements.
-- P2-04: Characterize sensitivity, selectivity, frequency stability, dynamic range, noise, output power, harmonics and spurious emissions.
-- Exit gate: documented improvements against baseline without unacceptable regressions; phase 1 control and safety tests repeated.
+## Phase 2 — Radio 2: Functional electronics modernization
+- P2-01: Reuse validated Phase 1 MCU/HMI architecture and original front panel.
+- P2-02: Replace all original internal radio-processing assemblies with new electronics; commercial modules and proven designs preferred.
+- P2-03: Preserve original external interfaces, nominal 13.8 VDC input, 100W nominal RF output (mode-specific ratings), 50-ohm antenna, original bands, receiver coverage and modes.
+- P2-04: Internal IF, synthesis, components and supply rails are flexible; conventional non-SDR baseline.
+- P2-05: Verify original performance, RF emissions, current budget, thermal behavior and independent hardware protection.
+- Exit gate: functional equivalence, complete replacement, verified RF and safety performance and documentation.
+- [Phase 2 EDP](phases/02-radio-modernization/DEVELOPMENT-PLAN.md)
 
 ## Phase 3 — Radio 3: Enhanced modern transceiver
 - P3-01: Incorporate validated phase 1 and 2 designs while retaining classic appearance and tactile controls.
@@ -47,7 +49,7 @@ Date: 2026-12-22 | Status: initial planning baseline
 - Exit gate: validated SDR operation, classic HMI, approved monitor arrangement and full RF/safety test report.
 
 ## Open engineering decisions
-Exact donor radios and board revisions; control-board partition and pinouts; final MCU; display driver; phase 2 upgrade targets; phase 3 feature set; SDR architecture and module selection; monitor; budget and quantitative acceptance thresholds. No wiring or hardware design is validated yet.
+Exact donor radios and board revisions; control-board partition and pinouts; final MCU; display driver; phase 2 module selection and external interface limits; phase 3 feature set; SDR architecture and module selection; monitor; budget and quantitative acceptance thresholds. No wiring or hardware design is validated yet.
 
 ## Reference
 [Kenwood TS-430S service manual (candidate reference)](https://www.qsl.net/sp9hzx/img/servmants430.pdf). Verify manual revision and applicability to each donor.
