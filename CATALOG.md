@@ -56,3 +56,6 @@ Paths below are planned, not yet populated.
 | 2026-12-22 | D003 | Arduino Mega 2560 proposed for initial prototyping; final hardware TBD. |
 
 Update this catalog when a workstream changes status, a decision is approved or a new deliverable is committed. Status vocabulary: Planned, In progress, Blocked, In review, Verified, Deferred. Link completed artifacts and test evidence; do not mark a phase verified without its exit gate.
+
+## Reference register
+- [REF-001 — Kenwood TS-430S Service Manual: engineering overview](docs/reference/REF-001-service-manual-overview.md). 1983, 56 pages. Reviewed; original PDF upload pending.
