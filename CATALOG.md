@@ -59,3 +59,5 @@ Update this catalog when a workstream changes status, a decision is approved or 
 
 ## Reference register
 - [REF-001 — Kenwood TS-430S Service Manual: engineering overview](docs/reference/REF-001-service-manual-overview.md). 1983, 56 pages. Reviewed; original PDF upload pending.
+
+- [REF-001 — Standalone technical summary](docs/reference/REF-001-service-manual-summary.md): assembly catalog, architecture, digital control, HMI, factory tests, diagnostic equipment and proposed engineering documents.
